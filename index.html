@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Toko Online Sederhana</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 20px;
+}
+h1 {
+    text-align: center;
+    color: #ee4d2d;
+}
+.produk-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.produk {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    width: 220px;
+    padding: 15px;
+    text-align: center;
+}
+.produk img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.produk h2 {
+    font-size: 18px;
+    margin: 10px 0 5px;
+}
+.produk p {
+    font-size: 16px;
+    color: #555;
+    margin: 5px 0;
+}
+.produk button {
+    background-color: #ee4d2d;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+.produk button:hover {
+    background-color: #ff6a3d;
+}
+</style>
+</head>
+<body>
+
+<h1>Daftar Produk</h1>
+
+<div class="produk-container">
+
+    <div class="produk">
+        <img src="https://images.unsplash.com/photo-1606813908452-6d38c3b62b16?auto=format&fit=crop&w=400&q=80" alt="Kamera DSLR">
+        <h2>Kamera DSLR</h2>
+        <p>Rp 5.500.000</p>
+        <button>Beli Sekarang</button>
+    </div>
+
+    <div class="produk">
+        <img src="https://images.unsplash.com/photo-1574180045827-681f8a1a9622?auto=format&fit=crop&w=400&q=80" alt="Headphone">
+        <h2>Headphone</h2>
+        <p>Rp 750.000</p>
+        <button>Beli Sekarang</button>
+    </div>
+
+    <div class="produk">
+        <img src="https://images.unsplash.com/photo-1567016544501-3baf8c18ef63?auto=format&fit=crop&w=400&q=80" alt="Jam Tangan">
+        <h2>Jam Tangan</h2>
+        <p>Rp 1.200.000</p>
+        <button>Beli Sekarang</button>
+    </div>
+
+    <div class="produk">
+        <img src="https://images.unsplash.com/photo-1580910051073-d1aa820aa923?auto=format&fit=crop&w=400&q=80" alt="Sneakers">
+        <h2>Sneakers</h2>
+        <p>Rp 950.000</p>
+        <button>Beli Sekarang</button>
+    </div>
+
+</div>
+
+</body>
+</html>
